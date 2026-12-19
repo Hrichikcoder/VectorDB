@@ -1,0 +1,212 @@
+[
+  {
+    "id": "doc_1",
+    "text": "Reboot your router and check the Ethernet cable if connectivity drops.",
+    "category": "networking",
+    "source": "troubleshooting_guide",
+    "year": 2025
+  },
+  {
+    "id": "doc_2",
+    "text": "Move your wireless router away from microwave ovens, cordless phones, and thick concrete walls to reduce 2.4 GHz interference.",
+    "category": "networking",
+    "source": "kb_article",
+    "year": 2024
+  },
+  {
+    "id": "doc_3",
+    "text": "Switch to public DNS resolvers such as 1.1.1.1 or 8.8.8.8 in adapter settings when websites fail to resolve by domain name.",
+    "category": "networking",
+    "source": "troubleshooting_guide",
+    "year": 2024
+  },
+  {
+    "id": "doc_4",
+    "text": "Update the router firmware from the admin console whenever security patches or stability improvements are released.",
+    "category": "networking",
+    "source": "release_notes",
+    "year": 2025
+  },
+  {
+    "id": "doc_5",
+    "text": "Corporate VPN sessions require UDP port 1194 outbound; ask your local administrator to allowlist the gateway IP.",
+    "category": "networking",
+    "source": "kb_article",
+    "year": 2023
+  },
+  {
+    "id": "doc_6",
+    "text": "Legacy WEP encryption is deprecated; configure WPA2-AES or WPA3 on your router to protect local traffic.",
+    "category": "networking",
+    "source": "policy_doc",
+    "year": 2022
+  },
+  {
+    "id": "doc_7",
+    "text": "Duplicate charges are automatically reversed within five business days after bank reconciliation.",
+    "category": "billing",
+    "source": "faq",
+    "year": 2025
+  },
+  {
+    "id": "doc_8",
+    "text": "Download itemized PDF invoices and tax receipts from the Payments section under Subscription History.",
+    "category": "billing",
+    "source": "kb_article",
+    "year": 2024
+  },
+  {
+    "id": "doc_9",
+    "text": "Upgrading mid-cycle applies a prorated charge based on the remaining days left in the current billing period.",
+    "category": "billing",
+    "source": "policy_doc",
+    "year": 2024
+  },
+  {
+    "id": "doc_10",
+    "text": "If a renewal payment fails, the card is retried automatically three times over seven days before the workspace pauses.",
+    "category": "billing",
+    "source": "faq",
+    "year": 2025
+  },
+  {
+    "id": "doc_11",
+    "text": "Annual subscriptions include a two-month discount and remain eligible for a full refund within 14 days of purchase.",
+    "category": "billing",
+    "source": "policy_doc",
+    "year": 2023
+  },
+  {
+    "id": "doc_12",
+    "text": "Update your VAT or GST identification number before the invoice finalizes so future statements reflect accurate tax details.",
+    "category": "billing",
+    "source": "kb_article",
+    "year": 2022
+  },
+  {
+    "id": "doc_13",
+    "text": "Use an authenticator app to generate time-based six-digit verification codes during sign-in.",
+    "category": "account",
+    "source": "kb_article",
+    "year": 2025
+  },
+  {
+    "id": "doc_14",
+    "text": "Credential reset links remain valid for 30 minutes and expire automatically once used or superseded by a newer request.",
+    "category": "account",
+    "source": "faq",
+    "year": 2024
+  },
+  {
+    "id": "doc_15",
+    "text": "Enterprise teams can configure SAML 2.0 single sign-on by uploading their identity provider XML metadata file.",
+    "category": "account",
+    "source": "kb_article",
+    "year": 2025
+  },
+  {
+    "id": "doc_16",
+    "text": "Idle browser sessions terminate after 12 hours by default; administrators can shorten the timeout for compliance needs.",
+    "category": "account",
+    "source": "policy_doc",
+    "year": 2024
+  },
+  {
+    "id": "doc_17",
+    "text": "Permanent account erasure purges personal profiles and uploaded attachments after a 30-day recovery grace window.",
+    "category": "account",
+    "source": "policy_doc",
+    "year": 2023
+  },
+  {
+    "id": "doc_18",
+    "text": "Change your primary email address from Security Settings; a confirmation link is sent to both the old and new inboxes.",
+    "category": "account",
+    "source": "faq",
+    "year": 2022
+  },
+  {
+    "id": "doc_19",
+    "text": "Clear dust from the rear exhaust vents and elevate the chassis on a hard surface to lower thermal throttling.",
+    "category": "hardware",
+    "source": "troubleshooting_guide",
+    "year": 2025
+  },
+  {
+    "id": "doc_20",
+    "text": "Lower display brightness, disable keyboard backlighting, and close background tabs to extend portable battery runtime.",
+    "category": "hardware",
+    "source": "faq",
+    "year": 2024
+  },
+  {
+    "id": "doc_21",
+    "text": "When an external monitor shows no signal over USB-C, confirm the cable supports DisplayPort Alt Mode and reseat both ends.",
+    "category": "hardware",
+    "source": "troubleshooting_guide",
+    "year": 2025
+  },
+  {
+    "id": "doc_22",
+    "text": "Calibrate the touchpad sensitivity slider and install the latest chipset driver if cursor jumps occur while typing.",
+    "category": "hardware",
+    "source": "troubleshooting_guide",
+    "year": 2023
+  },
+  {
+    "id": "doc_23",
+    "text": "Keep at least 15 percent free space on your solid-state drive to prevent write slowdowns and preserve flash wear leveling.",
+    "category": "hardware",
+    "source": "kb_article",
+    "year": 2024
+  },
+  {
+    "id": "doc_24",
+    "text": "Standard manufacturer hardware coverage lasts one year from delivery and excludes accidental liquid spills.",
+    "category": "hardware",
+    "source": "policy_doc",
+    "year": 2022
+  },
+  {
+    "id": "doc_25",
+    "text": "When the desktop client terminates unexpectedly or hangs at startup, reinstall it after purging corrupted temporary cache folders in AppData.",
+    "category": "software",
+    "source": "troubleshooting_guide",
+    "year": 2025
+  },
+  {
+    "id": "doc_26",
+    "text": "Disable non-essential startup add-ins under Preferences to shave several seconds off cold application launch times.",
+    "category": "software",
+    "source": "kb_article",
+    "year": 2024
+  },
+  {
+    "id": "doc_27",
+    "text": "Schedule automated nightly backups of your project workspace to encrypted local storage or a connected cloud bucket.",
+    "category": "software",
+    "source": "kb_article",
+    "year": 2025
+  },
+  {
+    "id": "doc_28",
+    "text": "Version 4.2 introduces a high-contrast dark theme that automatically follows your operating system appearance setting.",
+    "category": "software",
+    "source": "release_notes",
+    "year": 2024
+  },
+  {
+    "id": "doc_29",
+    "text": "Mute non-urgent alert banners during focus blocks by toggling Do Not Disturb inside the Notification Center.",
+    "category": "software",
+    "source": "faq",
+    "year": 2023
+  },
+  {
+    "id": "doc_30",
+    "text": "Export tabular reports in CSV or JSON format directly from the dashboard toolbar using UTF-8 encoding.",
+    "category": "software",
+    "source": "kb_article",
+    "year": 2022
+  }
+]
