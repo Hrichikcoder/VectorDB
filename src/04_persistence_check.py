@@ -1,5 +1,4 @@
-"""Phase 5: Cold-reload persistence check + naive keyword baseline comparison.
-
+"""
 Run this script in a fresh Python process after 01_ingest.py to verify that:
 1. PersistentClient reloads `knowledge_base` from ./chroma_db with no re-ingest.
 2. Document count and canonical metadata match data/sample_docs.json.

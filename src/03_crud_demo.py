@@ -1,5 +1,4 @@
-"""Phase 4B: Demonstrate the ChromaDB CRUD lifecycle.
-
+"""
 Operations covered (printing collection.count() after each mutation):
 - Read   : get() by ID and by metadata filter
 - Update : update() an existing document and its metadata

@@ -1,5 +1,4 @@
-"""Phase 4A: Demonstrate four progressive ChromaDB query patterns.
-
+"""
 Patterns covered:
 1. Basic semantic similarity search (with distance & cosine similarity)
 2. Paraphrase / synonym search (zero overlapping keywords)
